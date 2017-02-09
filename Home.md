@@ -43,17 +43,17 @@ Installation
    curl -L https://downloads.joomla.org/cms/joomla3/3-6-5/joomla_3-6-5-stable-full_package-zip -o joomla_3-6-5-stable-full_package.zip
    unzip -n joomla_3-6-5-stable-full_package.zip -d .
 ```
-#### 6. create Database
-  1. create database, users in phpmyadmin or whatever
+#### 6. create or restore from backup Joomla database
+  1. create database, users in phpmyadmin or mysql, assign rights as per Joomla requirements
   2. `cp .src/0_database/file2db.sh .`
   3. add host, port, user name and password (optionally) to `file2db.sh`
   4. `./file2db.sh .20170126_1417.sql.gz`  
 (файл с последним бекапом базы данных  `https://www.dropbox.com/s/lvsarnfsez6vl49/.20170126_1417.sql.gz?dl=0`)
-  5. create/copy Joomla `configuration.php` in `site-joomla/` directory  
 
 #### 7. finish Joomla installation
-  1. `chrome http://your.site/url`  
-(url should point to `site-joomla/` directory)
+  * create/copy prepared before Joomla `configuration.php` in `site-joomla/` directory  
+ or 
+  * open your Joomla root url eg. http://your.site/url in browser and finish installation (configuration.php will be made by Joomla installation script )
    
 #### 8. install build tools
 ```bash
