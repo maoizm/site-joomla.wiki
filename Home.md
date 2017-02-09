@@ -21,8 +21,8 @@ Installation
 ```
   1. check Node.js installation
 ```bash
-   node -v           # 7.5.0 or later
-   npm -v            # 4.1.2 or later
+       node -v           # 7.5.0 or later
+       npm -v            # 4.1.2 or later
 ```
 #### 3. install Apache 2.4.x, PHP 5.6.x, MySQL database 5.5.x
 
@@ -40,7 +40,8 @@ Installation
 #### 5. unpack Joomla CMS 3.6.5 to `site-joomla/` directory
 ```bash
    cd site-joomla
-   curl -L https://downloads.joomla.org/cms/joomla3/3-6-5/joomla_3-6-5-stable-full_package-zip -o joomla_3-6-5-stable-full_package.zip
+   curl -L https://downloads.joomla.org/cms/joomla3/3-6-5/joomla_3-6-5-stable-full_package-zip \
+        -o joomla_3-6-5-stable-full_package.zip
    unzip -n joomla_3-6-5-stable-full_package.zip -d .
 ```
 #### 6. create or restore from backup Joomla database
@@ -48,7 +49,7 @@ Installation
   2. `cp .src/0_database/file2db.sh . && chmod +x file2db.sh `
   3. add host, port, user name and password (optionally) to `file2db.sh`
   4. `./file2db.sh .20170126_1417.sql.gz`  
-(файл с последним бекапом базы данных  `https://www.dropbox.com/s/lvsarnfsez6vl49/.20170126_1417.sql.gz?dl=0`)
+(файл с последним бекапом базы данных  https://www.dropbox.com/s/lvsarnfsez6vl49/.20170126_1417.sql.gz?dl=0)
 
 #### 7. finish Joomla installation
   * create/copy prepared before Joomla `configuration.php` in `site-joomla/` directory  
