@@ -7,7 +7,7 @@ Installation
    export NVM_DIR="$HOME/.nvm"  
    [ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"
 ```   
-   4. check installation:  
+   1. check nvm installation:  
 ```bash 
        command -v nvm    # nvm
        nvm --version     # 0.33.0
