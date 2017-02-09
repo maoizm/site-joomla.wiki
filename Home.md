@@ -62,7 +62,7 @@
    # [........] Local version 4.0.0-alpha.2
    gulp --tasks    # prints list of tasks
 ```  
-### 9. build
+#### 9. build
 ```bash
    gulp compile
    gulp zip  
