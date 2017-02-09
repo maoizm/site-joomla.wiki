@@ -24,17 +24,17 @@
 ```
 #### 3. install Apache 2.4.x, PHP 5.6.x, MySQL database 5.5.x
 
-4. clone starlink.ua project ( eg. in site-joomla/ directory )
-
-  4.1. cd projects && git clone https://github.com/maoizm/site-joomla.git && cd site-joomla
-  4.2. git checkout develop
-  4.3. git config --local --add core.autocrlf input
-  4.4. git config --local --add push.default matching
-  4.5. git status 
-       # On branch develop
-       # Your branch is up-to-date with 'origin/develop'.
-       # nothing to commit, working tree clean
-
+#### 4. clone starlink.ua project ( eg. in `./site-joomla/` directory )
+```bash
+   cd projects && git clone https://github.com/maoizm/site-joomla.git && cd site-joomla
+   git checkout develop
+   git config --local --add core.autocrlf input
+   git config --local --add push.default matching
+   git status 
+   # On branch develop
+   # Your branch is up-to-date with 'origin/develop'.
+   # nothing to commit, working tree clean
+```
 5. unpack Joomla CMS 3.6.5 to site-joomla directory
   5.1. cd site-joomla
   5.2. curl -L https://downloads.joomla.org/cms/joomla3/3-6-5/joomla_3-6-5-stable-full_package-zip -o joomla_3-6-5-stable-full_package.zip
